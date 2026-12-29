@@ -1,0 +1,2 @@
+python -m uvicorn app.main:app --reload                                      
+python -m streamlit run frontend\streamlit_app.py                             
