@@ -1,0 +1,37 @@
+{
+  "programming_languages": {
+    "Python": ["python"],
+    "Java": ["java"],
+    "C": ["c", "c language"],
+    "C++": ["c++", "cpp"],
+    "JavaScript": ["javascript", "js"],
+    "SQL": ["sql", "structured query language"]
+  },
+  "frameworks": {
+    "React": ["react", "react.js", "reactjs"],
+    "Angular": ["angular", "angular.js", "angularjs"],
+    "Django": ["django"],
+    "Flask": ["flask"],
+    "FastAPI": ["fastapi", "fast api"],
+    "Spring Boot": ["spring boot"],
+    "TensorFlow": ["tensorflow", "tensor flow"],
+    "PyTorch": ["pytorch", "py torch"]
+  },
+  "tools": {
+    "Git": ["git"],
+    "GitHub": ["github", "git hub"],
+    "Docker": ["docker"],
+    "Kubernetes": ["kubernetes", "k8s"],
+    "Power BI": ["power bi", "powerbi"],
+    "Tableau": ["tableau"]
+  },
+  "ai_ml": {
+    "Machine Learning": ["machine learning", "ml"],
+    "Deep Learning": ["deep learning", "dl"],
+    "Natural Language Processing": ["natural language processing", "nlp"],
+    "Computer Vision": ["computer vision", "cv"],
+    "Generative AI": ["generative ai", "gen ai"],
+    "RAG": ["rag", "retrieval augmented generation", "retrieval-augmented generation"],
+    "Large Language Models": ["large language models", "large language model", "llms", "llm"]
+  }
+}
