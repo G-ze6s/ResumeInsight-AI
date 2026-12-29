@@ -62,7 +62,18 @@ Upload a text-based resume, paste a job posting, and select **Analyze resume**. 
 
 ## Screenshots
 
-Screenshots can be added here after running the dashboard locally.
+<img width="1908" height="1006" alt="image" src="https://github.com/user-attachments/assets/fa8eb8ff-d6e6-4ec6-aa87-38f7bcbac652" />
+<img width="578" height="39" alt="image" src="https://github.com/user-attachments/assets/fd6c1368-7b6c-4268-a021-0e7f3910be31" />
+<img width="1908" height="1003" alt="image" src="https://github.com/user-attachments/assets/e7001461-b9d4-4460-8b79-6472b7870d46" />
+<img width="1908" height="1005" alt="image" src="https://github.com/user-attachments/assets/bb0929c7-3ca1-4c00-af2b-0c608b4f3268" />
+<img width="1908" height="904" alt="image" src="https://github.com/user-attachments/assets/7c68605a-e947-499e-af95-aa921f4e4503" />
+<img width="1908" height="1009" alt="image" src="https://github.com/user-attachments/assets/c88b6929-f3fc-422b-9fe3-b0f10128f4ea" />
+<img width="1736" height="252" alt="image" src="https://github.com/user-attachments/assets/2a98eb53-b3af-439b-9c30-0624972501e9" />
+<img width="1820" height="244" alt="image" src="https://github.com/user-attachments/assets/efddc85a-a5a5-4c0e-a2b0-ddc11843c6c9" />
+
+
+
+
 
 ## Tests
 
