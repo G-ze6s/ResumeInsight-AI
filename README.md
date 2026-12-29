@@ -56,16 +56,6 @@ Open `http://localhost:8501`. API documentation is at `http://127.0.0.1:8000/doc
 
 Set `MAX_UPLOAD_MB`, `UPLOAD_TTL_SECONDS`, `SENTENCE_MODEL_NAME`, `SENTENCE_MODEL_DEVICE`, or `RESUME_ANALYZER_API_URL` to configure runtime behavior.
 
-### Optional Ollama recommendations
-
-Install and start Ollama separately, then pull a local model, for example:
-
-```cmd
-ollama pull llama3.2:3b
-```
-
-Keep Ollama running at its local default address (`http://127.0.0.1:11434`), enable **Add local Ollama suggestions** in the dashboard, and run the analysis. Configure `OLLAMA_BASE_URL` and `OLLAMA_MODEL` if you use a different local address or model. Only detected skill names and gap names are sent to Ollama; resume text and the pasted job description are not included. Ollama is optional and the built-in recommendations remain available when it is off or unavailable.
-
 ## Example workflow
 
 Upload a text-based resume, paste a job posting, and select **Analyze resume**. Review the score components and formula, then compare detected, matching, and missing skills. Download the JSON report for the complete structured result.
